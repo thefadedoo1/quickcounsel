@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Experts | QuickCounsel</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/experts.css" />
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- ================= TOP BAR ================= -->
+  <header class="topbar">
+    <div class="logo">QuickCounsel</div>
+    <div class="top-actions">
+      <input type="text" placeholder="Search experts..." />
+      <a href="dashboard.html" class="back-btn">Dashboard</a>
+    </div>
+  </header>
+
+  <!-- ================= PAGE LAYOUT ================= -->
+  <div class="experts-layout">
+
+    <!-- FILTER SIDEBAR -->
+    <aside class="filters">
+      <h3>Filters</h3>
+
+      <div class="filter-group">
+        <label>Category</label>
+        <select>
+          <option>All</option>
+          <option>Doctor</option>
+          <option>Career Advisor</option>
+          <option>Mental Health</option>
+          <option>Professional</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <label>Price (₹ / 10 min)</label>
+        <input type="range" min="50" max="500" />
+      </div>
+
+      <div class="filter-group">
+        <label>Rating</label>
+        <select>
+          <option>All</option>
+          <option>4+ ⭐</option>
+          <option>4.5+ ⭐</option>
+        </select>
+      </div>
+
+      <button class="apply-filter">Apply Filters</button>
+    </aside>
+
+    <!-- EXPERT LIST -->
+    <main class="experts-content">
+
+      <h2>Available Experts</h2>
+
+      <div class="expert-grid">
+
+        <!-- Expert Card -->
+        <div class="expert-card">
+          <img src="assets/images/doctor.png" alt="Doctor" />
+          <div class="expert-info">
+            <h4>Dr. Anil Sharma</h4>
+            <p>General Physician</p>
+            <span>⭐ 4.7 (210 reviews)</span>
+            <p class="price">₹150 / 10 min</p>
+            <button onclick="location.href='booking.html'">Book Session</button>
+          </div>
+        </div>
+
+        <div class="expert-card">
+          <img src="assets/images/career.png" alt="Career Expert" />
+          <div class="expert-info">
+            <h4>Priya Verma</h4>
+            <p>Career Advisor</p>
+            <span>⭐ 4.5 (180 reviews)</span>
+            <p class="price">₹100 / 10 min</p>
+            <button onclick="location.href='booking.html'">Book Session</button>
+          </div>
+        </div>
+
+        <div class="expert-card">
+          <img src="assets/images/mental.png" alt="Mental Health" />
+          <div class="expert-info">
+            <h4>Rohit Mehta</h4>
+            <p>Mental Health Counselor</p>
+            <span>⭐ 4.8 (250 reviews)</span>
+            <p class="price">₹120 / 10 min</p>
+            <button onclick="location.href='booking.html'">Book Session</button>
+          </div>
+        </div>
+
+        <div class="expert-card">
+          <img src="assets/images/pro.png" alt="Professional" />
+          <div class="expert-info">
+            <h4>Amit Kapoor</h4>
+            <p>Financial Consultant</p>
+            <span>⭐ 4.6 (140 reviews)</span>
+            <p class="price">₹200 / 10 min</p>
+            <button onclick="location.href='booking.html'">Book Session</button>
+          </div>
+        </div>
+
+      </div>
+
+    </main>
+  </div>
+
+  <!-- JS -->
+  <script src="js/experts.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Video Consultation | QuickCounsel</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/video-call.css">
+</head>
+
+<body>
+
+<header class="call-header">
+  <h3>Video Consultation Room</h3>
+  <span id="roomId"></span>
+  <button onclick="endCall()">End Call</button>
+</header>
+
+<main class="call-container">
+  <video id="localVideo" autoplay muted></video>
+  <video id="remoteVideo" autoplay></video>
+</main>
+
+<script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+<script src="js/video-call.js"></script>
+
+</body>
+</html>

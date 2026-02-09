@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Register | QuickCounsel</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/auth.css">
+</head>
+
+<body>
+
+<div class="auth-container">
+  <div class="auth-card">
+
+    <div class="auth-brand">
+      <h1>QuickCounsel</h1>
+      <p>Create your account</p>
+    </div>
+
+    <!-- ROLE -->
+    <div class="role-select">
+      <label>
+        <input type="radio" name="role" value="user" checked> User
+      </label>
+      <label>
+        <input type="radio" name="role" value="expert"> Expert
+      </label>
+    </div>
+
+    <!-- FORM -->
+    <form id="registerForm">
+
+      <div class="form-group">
+        <label>Full Name</label>
+        <input type="text" name="name" required />
+      </div>
+
+      <div class="form-group">
+        <label>Email</label>
+        <input type="email" name="email" required />
+      </div>
+
+      <div class="form-group">
+        <label>Password</label>
+        <input type="password" name="password" required />
+      </div>
+
+      <div class="form-group">
+        <label>Confirm Password</label>
+        <input type="password" name="confirmPassword" required />
+      </div>
+
+      <!-- EXPERT EXTRA -->
+      <div id="expertFields" style="display:none">
+        <div class="form-group">
+          <label>Expertise</label>
+          <input type="text" name="expertise">
+        </div>
+      </div>
+
+      <button type="submit">Register</button>
+    </form>
+
+    <div class="auth-links">
+      <p>Already registered? <a href="login.html">Login</a></p>
+    </div>
+
+  </div>
+</div>
+
+<script src="js/auth.js"></script>
+</body>
+</html>

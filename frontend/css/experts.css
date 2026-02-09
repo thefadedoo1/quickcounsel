@@ -1,0 +1,227 @@
+/* ================= ROOT VARIABLES ================= */
+:root {
+  --neon-blue: #3b82f6;
+  --neon-blue-soft: #60a5fa;
+  --deep-blue: #0f172a;
+  --bg-main: #f8fbff;
+  --card-bg: #ffffff;
+  --text-main: #0f172a;
+  --text-muted: #64748b;
+  --border-soft: rgba(59, 130, 246, 0.15);
+  --radius: 18px;
+}
+
+/* ================= GLOBAL ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background:
+    radial-gradient(circle at top left, #e0f2fe 0%, transparent 45%),
+    radial-gradient(circle at bottom right, #dbeafe 0%, transparent 45%),
+    var(--bg-main);
+  color: var(--text-main);
+}
+
+/* ================= TOP BAR ================= */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 60px;
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(18px);
+  border-bottom: 1px solid var(--border-soft);
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--neon-blue);
+}
+
+.top-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.top-actions input {
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: 1px solid var(--border-soft);
+  outline: none;
+}
+
+.back-btn {
+  color: var(--neon-blue);
+  font-weight: 500;
+}
+
+/* ================= LAYOUT ================= */
+.experts-layout {
+  display: flex;
+  padding: 40px 60px;
+  gap: 40px;
+}
+
+/* ================= FILTERS ================= */
+.filters {
+  width: 260px;
+  background: var(--card-bg);
+  padding: 28px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border-soft);
+  box-shadow: 0 20px 45px rgba(0,0,0,0.05);
+}
+
+.filters h3 {
+  margin-bottom: 20px;
+}
+
+.filter-group {
+  margin-bottom: 18px;
+}
+
+.filter-group label {
+  font-size: 14px;
+  color: var(--text-muted);
+  display: block;
+  margin-bottom: 6px;
+}
+
+.filter-group select,
+.filter-group input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid var(--border-soft);
+}
+
+.apply-filter {
+  width: 100%;
+  padding: 12px;
+  border-radius: 14px;
+  border: none;
+  background: linear-gradient(
+    135deg,
+    var(--neon-blue),
+    var(--neon-blue-soft)
+  );
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+/* ================= CONTENT ================= */
+.experts-content {
+  flex: 1;
+}
+
+.experts-content h2 {
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+/* ================= EXPERT CARD ================= */
+.expert-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 30px;
+}
+
+.expert-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background: var(--card-bg);
+  padding: 26px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border-soft);
+  box-shadow: 0 25px 60px rgba(2, 6, 23, 0.08);
+  transition: 0.4s ease;
+}
+
+.expert-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 35px 80px rgba(59, 130, 246, 0.25);
+}
+
+.expert-card img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--neon-blue-soft);
+}
+
+.expert-info h4 {
+  font-size: 18px;
+  margin-bottom: 4px;
+}
+
+.expert-info p {
+  font-size: 14px;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+}
+
+.expert-info span {
+  font-size: 13px;
+  color: var(--deep-blue);
+  display: block;
+  margin-bottom: 8px;
+}
+
+.price {
+  font-weight: 600;
+  color: var(--neon-blue);
+  margin-bottom: 12px;
+}
+
+/* ================= BUTTON ================= */
+.expert-info button {
+  padding: 10px 20px;
+  border-radius: 14px;
+  border: none;
+  background: linear-gradient(
+    135deg,
+    var(--neon-blue),
+    var(--neon-blue-soft)
+  );
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.expert-info button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 15px 35px rgba(59,130,246,0.4);
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 1000px) {
+  .experts-layout {
+    flex-direction: column;
+  }
+
+  .filters {
+    width: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  .topbar {
+    padding: 16px 24px;
+  }
+
+  .experts-layout {
+    padding: 30px 24px;
+  }
+}

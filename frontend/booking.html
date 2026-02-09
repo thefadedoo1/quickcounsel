@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Session | QuickCounsel</title>
+  <link rel="stylesheet" href="css/booking.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="topbar">
+  <div class="logo">QuickCounsel</div>
+  <a href="experts.html">← Back</a>
+</header>
+
+<div class="booking-container">
+
+  <!-- Expert Info -->
+  <section class="expert-info">
+    <img src="assets/images/doctor.png" alt="Expert">
+    <h3>Dr. Anil Sharma</h3>
+    <p>General Physician</p>
+    <span>⭐ 4.7</span>
+  </section>
+
+  <!-- Booking Form -->
+  <section class="booking-form">
+    <h2>Book Your Session</h2>
+
+    <label>Date</label>
+    <input type="date">
+
+    <label>Time Slot</label>
+    <select>
+      <option>10:00 AM</option>
+      <option>12:00 PM</option>
+      <option>4:00 PM</option>
+      <option>7:00 PM</option>
+    </select>
+
+    <label>Session Duration</label>
+    <select>
+      <option>5 Minutes</option>
+      <option>10 Minutes</option>
+      <option>15 Minutes</option>
+    </select>
+
+    <p class="price">Total: ₹150</p>
+
+    <button onclick="location.href='wallet.html'">Proceed to Pay</button>
+  </section>
+
+</div>
+
+<script src="js/booking.js"></script>
+</body>
+</html>

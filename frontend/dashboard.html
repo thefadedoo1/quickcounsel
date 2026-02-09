@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>User Dashboard | QuickCounsel</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/dashboard.css" />
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- ================= TOP NAVBAR ================= -->
+  <header class="topbar">
+    <div class="logo">QuickCounsel</div>
+
+    <div class="top-actions">
+      <input type="text" placeholder="Search experts..." />
+      <div class="wallet">₹120</div>
+      <div class="profile">Nitin</div>
+    </div>
+  </header>
+
+  <!-- ================= MAIN LAYOUT ================= -->
+  <div class="layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+  <ul>
+    <li class="active">Dashboard</li>
+    <li onclick="location.href='experts.html'">Book Session</li>
+    <li>My Appointments</li>
+    <li onclick="location.href='wallet.html'">Wallet</li>
+    <li>Consultation History</li>
+    <li onclick="location.href='login.html'">Logout</li>
+  </ul>
+</aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="content">
+
+      <!-- Greeting -->
+      <section class="welcome">
+        <h2>Welcome back, Nitin 👋</h2>
+        <p>Find the right expert and get instant advice</p>
+      </section>
+
+      <!-- Categories -->
+      <section class="categories">
+        <h3>Categories</h3>
+        <div class="category-row">
+          <div class="category-card">🩺 Doctor</div>
+          <div class="category-card">🎓 Career</div>
+          <div class="category-card">🧠 Mental Health</div>
+          <div class="category-card">💼 Professional</div>
+        </div>
+      </section>
+
+      <!-- Experts -->
+      <section class="experts">
+        <h3>Available Experts</h3>
+
+        <div class="expert-grid">
+
+          <!-- Expert Card -->
+          <div class="expert-card">
+            <img src="assets/images/doctor.png" alt="Expert" />
+            <h4>Dr. Anil Sharma</h4>
+            <p>General Physician</p>
+            <span>⭐ 4.7</span>
+            <p class="price">₹150 / 10 min</p>
+            <button>Book Now</button>
+          </div>
+
+          <div class="expert-card">
+            <img src="assets/images/career.png" alt="Expert" />
+            <h4>Priya Verma</h4>
+            <p>Career Advisor</p>
+            <span>⭐ 4.5</span>
+            <p class="price">₹100 / 10 min</p>
+            <button>Book Now</button>
+          </div>
+
+          <div class="expert-card">
+            <img src="assets/images/mental.png" alt="Expert" />
+            <h4>Rohit Mehta</h4>
+            <p>Mental Health Counselor</p>
+            <span>⭐ 4.8</span>
+            <p class="price">₹120 / 10 min</p>
+            <button>Book Now</button>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- JS -->
+  <script src="js/dashboard.js"></script>
+
+</body>
+</html>

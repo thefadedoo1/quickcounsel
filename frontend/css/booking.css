@@ -1,0 +1,60 @@
+body {
+  background:
+    radial-gradient(circle at top left, #e0f2fe 0%, transparent 45%),
+    radial-gradient(circle at bottom right, #dbeafe 0%, transparent 45%),
+    #f8fbff;
+  font-family: 'Poppins', sans-serif;
+}
+
+.booking-container {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  padding: 80px;
+}
+
+.expert-info,
+.booking-form {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  border: 1px solid rgba(59,130,246,0.2);
+  box-shadow: 0 25px 60px rgba(2,6,23,0.12);
+  width: 320px;
+}
+
+.expert-info img {
+  width: 100px;
+  border-radius: 50%;
+  margin-bottom: 12px;
+  border: 3px solid #60a5fa;
+}
+
+.booking-form label {
+  font-size: 13px;
+  color: #64748b;
+}
+
+.booking-form input,
+.booking-form select {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0 18px;
+  border-radius: 14px;
+  border: 1px solid rgba(59,130,246,0.2);
+}
+
+.price {
+  font-weight: 600;
+  color: #3b82f6;
+  margin-bottom: 20px;
+}
+
+.booking-form button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #3b82f6, #60a5fa);
+  color: white;
+  border: none;
+}

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Expert Dashboard | QuickCounsel</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/expert-dashboard.css">
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+<header class="topbar">
+  <div class="logo" onclick="location.href='expert-dashboard.html'">QuickCounsel</div>
+  <div class="expert-profile">Dr. Anil Sharma</div>
+</header>
+
+<!-- MAIN LAYOUT -->
+<div class="layout">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <ul>
+      <li class="active">Dashboard</li>
+      <li>My Sessions</li>
+      <li>Earnings</li>
+      <li>Set Availability</li>
+      <li>Withdraw</li>
+      <li onclick="logout()">Logout</li>
+    </ul>
+  </aside>
+
+  <!-- CONTENT -->
+  <main class="content">
+
+    <!-- STATS -->
+    <section class="stats">
+      <div class="stat-card">
+        <h3>Today’s Sessions</h3>
+        <p>4</p>
+      </div>
+      <div class="stat-card">
+        <h3>Total Earnings</h3>
+        <p>₹8,450</p>
+      </div>
+      <div class="stat-card">
+        <h3>Rating</h3>
+        <p>⭐ 4.7</p>
+      </div>
+    </section>
+
+    <!-- UPCOMING SESSIONS -->
+    <section class="sessions">
+      <h3>Upcoming Sessions</h3>
+
+      <div class="session-card">
+        <span>10:00 AM</span>
+        <span>User: Nitin</span>
+        <button>Start Session</button>
+      </div>
+
+      <div class="session-card">
+        <span>4:00 PM</span>
+        <span>User: Rahul</span>
+        <button>Start Session</button>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<script src="js/expert-dashboard.js"></script>
+</body>
+</html>

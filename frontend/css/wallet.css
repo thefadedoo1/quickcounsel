@@ -1,0 +1,51 @@
+body {
+  background:
+    radial-gradient(circle at top left, #e0f2fe 0%, transparent 45%),
+    radial-gradient(circle at bottom right, #dbeafe 0%, transparent 45%),
+    #f8fbff;
+  font-family: 'Poppins', sans-serif;
+}
+
+.wallet-container {
+  padding: 80px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.balance-card {
+  background: linear-gradient(135deg, #3b82f6, #60a5fa);
+  color: white;
+  padding: 40px;
+  border-radius: 26px;
+  margin-bottom: 40px;
+  box-shadow: 0 35px 80px rgba(59,130,246,0.45);
+}
+
+.balance {
+  font-size: 36px;
+  font-weight: 600;
+  margin: 14px 0;
+}
+
+.balance-card button {
+  padding: 12px 24px;
+  border-radius: 18px;
+  border: none;
+  background: white;
+  color: #3b82f6;
+  font-weight: 500;
+}
+
+.transactions ul {
+  list-style: none;
+}
+
+.transactions li {
+  background: white;
+  padding: 20px 26px;
+  border-radius: 18px;
+  margin-bottom: 14px;
+  display: flex;
+  justify-content: space-between;
+  border: 1px solid rgba(59,130,246,0.2);
+}
